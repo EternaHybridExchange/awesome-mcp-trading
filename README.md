@@ -49,6 +49,7 @@
 ## Trading Tools
 
 - [MCP Trading Agent](https://github.com/eterna-exchange/mcp-trading-agent) - IDE configurations and trading strategies for Claude Code, Cursor, and Claude Desktop.
+- [Stax Labs](https://github.com/Stax-app/stax-skill) - Screen stocks and simulate historical portfolio rules through two read-only MCP tools with a Stax Labs API key.
 
 ## Agent Frameworks
 
