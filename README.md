@@ -40,7 +40,7 @@
 
 ## DEX and DeFi
 
-- Your contribution here!
+- [Bitpont](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/) - Hosted MCP server for swap quotes, bridge comparisons and lending market data.
 
 ## Portfolio Management
 
